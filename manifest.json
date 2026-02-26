@@ -1,10 +1,10 @@
 {
-  "name": "Doodle Pocket",
-  "short_name": "DoodlePocket",
+  "name": "BluePro Dispatch Jump",
+  "short_name": "BluePro Jump",
   "start_url": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#ecfcff",
-  "theme_color": "#63d1ff",
-  "description": "A mobile-friendly Doodle Jump style game built with static HTML, CSS, and vanilla JavaScript."
+  "background_color": "#ecf9ff",
+  "theme_color": "#48aee6",
+  "description": "A BluePro-themed mobile Doodle Jump style game with dispatch hazards, AI receptionist shields, and smart boost power-ups."
 }

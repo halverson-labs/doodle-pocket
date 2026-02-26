@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+  >
+  <meta name="theme-color" content="#6fd5ff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Doodle Pocket</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="gameCanvas" aria-label="Doodle jump game"></canvas>
+
+    <header id="hud" class="hud">
+      <div id="scoreLabel" class="hud-item">Score: 0</div>
+      <div id="bestLabel" class="hud-item hud-center">Best: 0</div>
+      <button id="pauseBtn" class="hud-btn" type="button" aria-label="Pause game">Pause</button>
+    </header>
+
+    <div id="hint" class="hint hidden">Tilt or touch</div>
+
+    <div id="touchControls" class="touch-controls hidden" aria-label="Touch controls">
+      <button id="leftControl" class="touch-half" type="button" aria-label="Move left">Left</button>
+      <button id="rightControl" class="touch-half" type="button" aria-label="Move right">Right</button>
+    </div>
+
+    <div id="startOverlay" class="overlay">
+      <div class="panel">
+        <h1>Doodle Pocket</h1>
+        <p id="startInstructions">Tilt your phone or hold left/right to bounce upward.</p>
+        <div class="panel-row">
+          <button id="playBtn" class="primary" type="button">Play</button>
+          <button id="startSoundBtn" class="secondary" type="button">Sound: Off</button>
+        </div>
+        <button id="startControlsBtn" class="secondary tiny" type="button">Controls: Auto</button>
+      </div>
+    </div>
+
+    <div id="pauseOverlay" class="overlay hidden">
+      <div class="panel">
+        <h2>Paused</h2>
+        <div class="panel-row">
+          <button id="resumeBtn" class="primary" type="button">Resume</button>
+          <button id="pauseSoundBtn" class="secondary" type="button">Sound: Off</button>
+        </div>
+        <div class="panel-row">
+          <button id="pauseControlsBtn" class="secondary tiny" type="button">Controls: Auto</button>
+          <button id="pauseRestartBtn" class="secondary tiny" type="button">Restart</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="gameOverOverlay" class="overlay hidden">
+      <div class="panel">
+        <h2>Game Over</h2>
+        <p id="finalScore">Score: 0</p>
+        <p id="bestScore">Best: 0</p>
+        <button id="restartBtn" class="primary" type="button">Restart</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

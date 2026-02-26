@@ -1,0 +1,10 @@
+{
+  "name": "Doodle Pocket",
+  "short_name": "DoodlePocket",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ecfcff",
+  "theme_color": "#63d1ff",
+  "description": "A mobile-friendly Doodle Jump style game built with static HTML, CSS, and vanilla JavaScript."
+}
